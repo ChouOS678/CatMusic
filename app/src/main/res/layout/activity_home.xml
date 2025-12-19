@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--    引入NavBar-->
+    <include layout="@layout/tab_bar"/>
+
+    <TextView
+        android:id="@+id/home_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="8dp"
+        android:text="加载中..."
+        android:textColor="@color/t3color"
+        android:textSize="@dimen/T3" />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="155dp">
+        <!--   无限循环轮播-->
+        <com.example.catmusic.ui.activity.MyViewPager
+            android:id="@+id/looper_pager"
+            android:layout_height="match_parent"
+            android:layout_width="match_parent" />
+        <LinearLayout
+            android:id="@+id/dot_wrap"
+            android:layout_width="match_parent"
+            android:orientation="horizontal"
+            android:layout_alignParentBottom="true"
+            android:gravity="center"
+            android:layout_marginBottom="@dimen/marginSize"
+            android:layout_height="wrap_content">
+        </LinearLayout>
+    </RelativeLayout>
+    <!--    专辑列表展示-->
+    <TextView
+        android:layout_width="match_parent"
+        android:text="推荐专辑"
+        android:layout_marginTop="@dimen/marginSize"
+        android:layout_gravity="center"
+        android:layout_marginLeft="@dimen/marginSize"
+        android:textColor="@color/t1color"
+        android:textSize="@dimen/T1"
+        android:layout_height="wrap_content"/>
+
+<!--     第一步： 控件-->
+    <androidx.recyclerview.widget.RecyclerView
+
+        android:id="@+id/ablums_list"
+        android:layout_marginTop="@dimen/marginSize"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

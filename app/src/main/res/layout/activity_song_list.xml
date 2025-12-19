@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:gravity="center_horizontal"
+    tools:context=".ui.activity.SongListActivity">
+    <!--    引入NavBar-->
+    <include layout="@layout/tab_bar"/>
+    <ImageView
+        android:id="@+id/ablum_pic"
+        android:layout_marginTop="@dimen/marginSize"
+        android:layout_width="200dp"
+
+        android:layout_height="200dp"/>
+    <TextView
+        android:id="@+id/ablum_title"
+        android:layout_width="wrap_content"
+        android:textColor="@color/t2color"
+
+        android:layout_marginTop="@dimen/marginSize"
+        android:textSize="@dimen/T2"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/album_totel"
+        android:layout_width="wrap_content"
+
+        android:textColor="@color/t3color"
+        android:textSize="@dimen/T3"
+        android:layout_height="wrap_content"/>
+     <TextView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:textSize="@dimen/T1"
+         android:textColor="@color/t1color"
+         android:layout_marginTop="@dimen/marginSize"
+         android:layout_marginLeft="@dimen/marginSize"
+         android:layout_marginBottom="@dimen/marginSize"
+         android:text="歌曲列表"/>
+     <androidx.recyclerview.widget.RecyclerView
+         android:id="@+id/songs_list"
+         android:layout_width="match_parent"
+         android:layout_height="match_parent"/>
+</LinearLayout>

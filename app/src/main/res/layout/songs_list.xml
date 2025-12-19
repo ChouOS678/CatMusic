@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_marginBottom="@dimen/marginSize"
+    android:layout_marginRight="@dimen/marginSize"
+    android:layout_marginLeft="@dimen/marginSize"
+    android:id="@+id/item_container"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:id="@+id/song_icon"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginRight="@dimen/marginSize"
+        />
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_height="match_parent">
+        <TextView
+            android:textColor="@color/t2color"
+            android:id="@+id/song_title"
+            android:text="歌曲名称"
+            android:textSize="@dimen/T2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/singer"
+            android:layout_weight="1"
+            android:textColor="@color/t3color"
+            android:textSize="@dimen/T3"
+            android:layout_width="match_parent"
+            android:text="歌手"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>
